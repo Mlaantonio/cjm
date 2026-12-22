@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/29vm9o5hvzgu9.js"
+3:"/_next/static/chunks/3c205f0fp8op7.js"
+4:I[22016,["$2","$3"],""]
+5:I[5500,["$2"],"Image"]
+6:I[39756,["$2"],"default"]
+7:I[37457,["$2"],"default"]
+e:I[87065,["$2","$3"],"default"]
+f:I[97367,["$2"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$2"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$2"],"$15"]
+17:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/1-m3pz6tm0ikl.css","style"]
+9:X
+c:X
+c:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"pagina-form","children":["$","div",null,{"className":"caixa","children":[["$","h1",null,{"children":"Esqueci a senha"}],["$","p",null,{"className":"subtitulo","children":"Informe o e-mail do seu cadastro. Enviaremos um código para você criar uma nova senha."}],["$","$Le",null,{}],["$","div",null,{"className":"acoes-secundarias","children":["$","$L4",null,{"href":"/entrar","className":"btn-link","children":"← Voltar para o login"}]}]]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/3c205f0fp8op7.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":"esqueci-senha","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1-m3pz6tm0ikl.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/29vm9o5hvzgu9.js","async":true}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"children":["$","div",null,{"className":"app-container","children":[["$","header",null,{"className":"navbar","children":[["$","$L4",null,{"href":"/","className":"logo-container","aria-label":"CJM Infocell - página inicial","children":["$","span",null,{"className":"logo-marca","children":[["$","$L5",null,{"src":"/logo.png","alt":"CJM Infocell Logo","className":"logo","width":155,"height":85,"priority":true}],["$","svg",null,{"className":"logo-infocell","viewBox":"0 0 155 85","aria-hidden":"true","children":["$","text",null,{"x":"36","y":"65.6","fontSize":"8.4","textLength":"37.5","lengthAdjust":"spacingAndGlyphs","children":"INFOCELL"}]}]]}]}],["$","nav",null,{"className":"nav-links","children":[["$","$L4",null,{"href":"/#home","children":"Home"}],["$","$L4",null,{"href":"/#servicos","children":"Serviços"}],["$","$L4",null,{"href":"/#quem-somos","children":"Quem Somos"}],["$","$L4",null,{"href":"/#contato","children":"Contato"}],["$","$L4",null,{"href":"/cliente","className":"nav-destaque","children":"Área do Cliente"}]]}]]}],["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","footer",null,{"className":"footer","children":["$","p",null,{"children":["© ",2026," CJM Infocell. Todos os direitos reservados. By"," ",["$","a",null,{"href":"https://github.com/mariocoldor","target":"_blank","rel":"noopener noreferrer","className":"link-prata","children":"Mario Coldor"}],"."]}]}]]}]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Esqueci a senha | CJM Infocell"}],["$","meta","1",{"name":"description","content":"CJM Infocell - Manutenção de Smartphones, Assistência Técnica e Acessórios."}],["$","meta","2",{"name":"google-site-verification","content":"r5xjv_doLv4jXucgsvkablSA0kLCQQcuJa-ZXksclY8"}],["$","link","3",{"rel":"icon","href":"/favicon.ico"}],["$","$L17","4",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$9"}},"u":"$@19","b":"TT-K5I8xs7YkF8GXph1hD"}
+11:null
+9:300
+19:true
+9:C
+b:"$undefined"
+8:"$undefined"
+18:"$undefined"
+12:"$undefined"

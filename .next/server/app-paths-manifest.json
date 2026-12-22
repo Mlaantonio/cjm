@@ -1,0 +1,11 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/cadastro/page": "app/cadastro/page.js",
+  "/cliente/cadastro/page": "app/cliente/cadastro/page.js",
+  "/cliente/page": "app/cliente/page.js",
+  "/cliente/senha/page": "app/cliente/senha/page.js",
+  "/entrar/page": "app/entrar/page.js",
+  "/esqueci-senha/page": "app/esqueci-senha/page.js",
+  "/page": "app/page.js"
+}
