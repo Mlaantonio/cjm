@@ -1,0 +1,15 @@
+{
+  "node": {
+    "6060188e843acb0b0e720f89756bac039ab6dddcba": {
+      "workers": {
+        "app/entrar/page": {
+          "moduleId": "[project]/.next-internal/server/app/entrar/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/app/entrar/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "exportedName": "entrar",
+      "filename": "src/app/entrar/actions.ts"
+    }
+  },
+  "edge": {}
+}

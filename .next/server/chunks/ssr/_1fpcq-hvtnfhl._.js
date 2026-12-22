@@ -1,0 +1,3 @@
+(()=>{"use strict";module.exports=[40540,a=>{var b=a.i(95543),c=a.i(51033);a.S([b,"00d8d538cc9b6d695499c3418047ff261732447b1a,f",0,c,"60b7b8868efa83b19690a48f30335543468fcffbb5,f"],40540)},31754,a=>{let b=(process.env.CJM_API_URL??"https://sistema-cjm.vercel.app/api/v1").replace(/\/$/,"");a.s(["M",0,async function(a,c){let d=await fetch(`${b}${a}`,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(c),cache:"no-store"}),e={};try{e=await d.json()}catch{}return{status:d.status,dados:e}},"t",0,"Não foi possível conectar ao sistema. Tente novamente em instantes."])}];})()
+
+//# sourceMappingURL=_1fpcq-hvtnfhl._.js.map

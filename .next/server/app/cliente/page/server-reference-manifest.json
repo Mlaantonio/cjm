@@ -1,0 +1,15 @@
+{
+  "node": {
+    "00d8d538cc9b6d695499c3418047ff261732447b1a": {
+      "workers": {
+        "app/cliente/page": {
+          "moduleId": 20373,
+          "async": false
+        }
+      },
+      "exportedName": "sair",
+      "filename": "src/app/cliente/actions.ts"
+    }
+  },
+  "edge": {}
+}
