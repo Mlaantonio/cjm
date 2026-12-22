@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/lib/contato.ts"],"sourcesContent":["export const WHATSAPP = '5519983768189';\nexport const TELEFONE_EXIBICAO = '(19) 98376-8189';\nexport const EMAIL = 'contato@cjm.servicos.ws';\n\nexport function linkWhatsApp(mensagem: string): string {\n  return `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(mensagem)}`;\n}\n"],"names":["WHATSAPP","TELEFONE_EXIBICAO","EMAIL","linkWhatsApp","mensagem","encodeURIComponent"],"mappings":"AAAO,IAAMA,EAAW,2BAEH,gCAEd,SAASG,AAAaC,CAAgB,EAC3C,MAAO,CAAC,cAAc,EAAEJ,EAAS,MAAM,EAAEK,mBAAmBD,GAAAA,CAAW,AACzE,QALiC"}},
-    {"offset": {"line": 0, "column": 208}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
-}

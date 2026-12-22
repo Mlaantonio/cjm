@@ -1,5 +1,0 @@
-module.exports=[35742,a=>{"use strict";var b=a.i(87924),c=a.i(72131);a.s(["default",0,function({campos:a,titulo:d,textoBotao:e}){let[f,g]=(0,c.useState)(!1);return(0,b.jsxs)("form",{onSubmit:function(b){var c;b.preventDefault();let e=new FormData(b.currentTarget),f=a.map(a=>[a.rotulo,String(e.get(a.nome)??"").trim()]).filter(([,a])=>a).map(([a,b])=>`${a}: ${b}`);window.open((c=`${d}
-
-${f.join("\n")}`,`https://wa.me/5519983768189?text=${encodeURIComponent(c)}`),"_blank","noopener,noreferrer"),g(!0)},className:"form",children:[a.map(a=>(0,b.jsxs)("label",{children:[(0,b.jsxs)("span",{children:[a.rotulo,!a.obrigatorio&&(0,b.jsx)("span",{className:"opcional",children:" (opcional)"})]}),(0,b.jsx)("input",{name:a.nome,type:a.tipo??"text",autoComplete:a.autoComplete,placeholder:a.placeholder,required:a.obrigatorio})]},a.nome)),f&&(0,b.jsx)("p",{className:"sucesso",role:"status",children:"Abrimos o WhatsApp com seus dados. É só enviar a mensagem que a nossa equipe responde por lá."}),(0,b.jsx)("button",{type:"submit",className:"btn-secondary btn-largo",children:e})]})}],35742)}];
-
-//# sourceMappingURL=src_components_FormWhatsApp_tsx_0xtix24hmo59u._.js.map
