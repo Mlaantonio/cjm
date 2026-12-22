@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../.next-internal/server/app/cliente/cadastro/page/actions.mjs%20%28server%20actions%20loader%29"],"sourcesContent":["export {sair as '00d8d538cc9b6d695499c3418047ff261732447b1a'} from 'ACTIONS_MODULE0'\n"],"names":[],"mappings":"AAAA,IAAA,EAAA,EAAA,CAAA,CAAA"}},
-    {"offset": {"line": 0, "column": 118}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
-}

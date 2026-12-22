@@ -1,16 +1,35 @@
-# React + Vite
+# CJM Infocell — site
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Site institucional e Área do Cliente da CJM Infocell, feito com Next.js (App Router) e TypeScript.
 
-Currently, two official plugins are available:
+## Rodando localmente
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+cp .env.example .env.local   # e ajuste CJM_API_URL
+npm install
+npm run dev                  # http://localhost:3000
+```
 
-## React Compiler
+## Estrutura
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```
+public/                  imagens estáticas (logo, fundo, favicon)
+src/app/                 rotas (cada pasta = uma URL)
+  page.tsx               página inicial (/)
+  entrar/                login (/entrar)
+  esqueci-senha/         recuperação de senha por código
+  cadastro/              pedido de cadastro (via WhatsApp, a API ainda não tem a rota)
+  cliente/               área logada (/cliente, /cliente/cadastro, /cliente/senha)
+src/components/          componentes reutilizáveis (Header, Footer, ...)
+src/lib/                 acesso à CJM API e utilitários
+```
 
-## Expanding the ESLint configuration
+## Integração com a API do sisCJM (v1)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Endereço padrão: `https://sistema-cjm.vercel.app/api/v1` (pode ser trocado por `CJM_API_URL`).
+- As chamadas saem do **servidor** do site (Server Actions), nunca do navegador: a API não libera CORS.
+- Login (`/auth/login`): o token Bearer fica em um cookie HttpOnly do site (`cjm_token`) que expira junto com o token;
+  o JavaScript do navegador não tem acesso a ele. Os dados do usuário ficam em `cjm_usuario`.
+- Esqueci a senha (`/auth/esqueci-senha` + `/auth/redefinir-senha`): fluxo em duas etapas com código de 6 números
+  por e-mail, usado também em "Trocar senha" na área do cliente. As tentativas de código são contadas no site (máx. 3).
+- Arquivos: `src/lib/cjmApi.ts`, `src/lib/sessao.ts`, `src/app/entrar/actions.ts`, `src/components/recuperar-senha/`.
