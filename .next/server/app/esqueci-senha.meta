@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/esqueci-senha/layout,_N_T_/esqueci-senha/page,_N_T_/esqueci-senha"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/esqueci-senha/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/6ada4034e8a7dc52b0087b05b9f47cae6db99ff88ed596b3016f1e17e55c9083/$/esqueci-senha",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/esqueci-senha/page"
+    },
+    "isFallback": false
+  }
+}

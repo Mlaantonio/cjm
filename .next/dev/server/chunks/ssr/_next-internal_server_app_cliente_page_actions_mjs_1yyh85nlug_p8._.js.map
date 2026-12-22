@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 12, "column": 0}, "map": {"version":3,"sources":["file:///home/mario-coldor/projects/siteCJM/.next-internal/server/app/cliente/page/actions.mjs%20(server%20actions%20loader)"],"sourcesContent":["export {sair as '007c72fd965886963619d5b632b25c4058d798ae6a'} from 'ACTIONS_MODULE0'\n"],"names":[],"mappings":";AAAA"}}]
+}
