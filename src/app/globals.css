@@ -287,6 +287,42 @@ section h2 {
   display: flex;
 }
 
+/* "INFOCELL" vermelho sobre a logo: 1 s aceso, 1 s apagado */
+.logo-marca {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+}
+
+.logo-infocell {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.logo-infocell text {
+  fill: #ff1f1f;
+  font-family: 'Times New Roman', Georgia, serif;
+  font-weight: 700;
+  paint-order: stroke fill;
+  stroke: #2a0000;
+  stroke-width: 0.6px;
+  filter: drop-shadow(0 0 1.5px rgba(255, 40, 40, 0.9));
+  animation: logo-piscar 2s steps(1) infinite;
+}
+
+@keyframes logo-piscar {
+  50% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-infocell text {
+    animation: none;
+  }
+}
+
 .nav-links .nav-destaque {
   border: 1px solid var(--accent-silver);
   border-radius: 4px;
@@ -627,6 +663,40 @@ section h2 {
   content: '';
   flex: 1;
   border-top: 1px solid #ddd;
+}
+
+.aviso-login {
+  margin-bottom: 1rem;
+}
+
+.nota-form {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.campo-codigo {
+  font-family: 'Courier New', ui-monospace, monospace;
+  font-size: 1.4rem !important;
+  letter-spacing: 0.4em;
+  text-align: center;
+}
+
+.acoes-linha {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.acoes-linha .btn-link {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.btn-largo {
+  display: block;
 }
 
 .opcional,

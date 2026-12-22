@@ -9,6 +9,7 @@ export function camposVisiveis(registro: Record<string, unknown>): [string, unkn
 
 /** "dataEntrada" / "data_entrada" -> "Data entrada" */
 export function rotulo(chave: string): string {
+  if (/[\sA-ZÀ-Ú]/.test(chave.charAt(0)) || chave.includes(' ')) return chave;
   const texto = chave
     .replace(/_/g, ' ')
     .replace(/([a-z])([A-Z])/g, '$1 $2')
@@ -31,13 +32,4 @@ export function valor(v: unknown): string {
     }
   }
   return String(v);
-}
-
-/** Primeiro campo existente entre os nomes informados (útil enquanto os nomes reais da API não estão fixados). */
-export function campo(registro: Record<string, unknown>, ...nomes: string[]): unknown {
-  for (const nome of nomes) {
-    const achado = Object.keys(registro).find((k) => k.toLowerCase() === nome.toLowerCase());
-    if (achado && registro[achado] !== null && registro[achado] !== '') return registro[achado];
-  }
-  return undefined;
 }

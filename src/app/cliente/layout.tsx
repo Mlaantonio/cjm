@@ -1,25 +1,23 @@
 import Link from 'next/link';
-import { getMeuCadastro } from '@/lib/api';
-import { campo } from '@/lib/formatar';
-
-export const dynamic = 'force-dynamic';
+import { redirect } from 'next/navigation';
+import { lerSessao } from '@/lib/sessao';
+import { sair } from './actions';
 
 export default async function ClienteLayout({ children }: { children: React.ReactNode }) {
-  // Se a sessão for inválida, getMeuCadastro redireciona para /entrar.
-  const cadastro = await getMeuCadastro();
-  const nome = String(campo(cadastro, 'nome', 'name', 'razaoSocial', 'email') ?? 'cliente');
-  const primeiroNome = nome.split(' ')[0];
+  const sessao = await lerSessao();
+  if (!sessao) redirect('/entrar');
+  const primeiroNome = sessao.usuario.nome?.split(' ')[0] || 'cliente';
 
   return (
     <main className="area-cliente">
       <aside className="menu-cliente">
         <p className="saudacao">Olá, {primeiroNome}!</p>
         <nav>
-          <Link href="/cliente">Minhas ordens de serviço</Link>
+          <Link href="/cliente">Início</Link>
           <Link href="/cliente/cadastro">Meu cadastro</Link>
           <Link href="/cliente/senha">Trocar senha</Link>
         </nav>
-        <form action="/sair" method="post">
+        <form action={sair}>
           <button type="submit" className="btn-sair">Sair</button>
         </form>
       </aside>
